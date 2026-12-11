@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.zip
+data/
+logs/
+predictions/
+figures/
+results/

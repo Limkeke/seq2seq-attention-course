@@ -1,0 +1,13 @@
+Collected on 2026-12-06 via existing SSH session.
+hostname: autodl-container-fbe943823b-b3edf11a
+python: 3.12.3
+torch: 2.5.1+cu124
+cuda: available
+GPU: NVIDIA GeForce RTX 4080 SUPER
+GPU VRAM: 31.48 GB
+nvidia-smi driver: 595.71.05; CUDA 13.2
+system disk: overlay 30G, used 807M, available about 30G
+data path: /root/autodl-tmp exists and writable
+network: download.pytorch.org, pypi.org, github.com reachable
+tools: git/wget/unzip available; tmux unavailable
+packages installed for experiment: sacrebleu==2.6.0, matplotlib

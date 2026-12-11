@@ -1,0 +1,3 @@
+torch
+sacrebleu==2.6.0
+matplotlib

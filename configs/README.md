@@ -1,0 +1,1 @@
+formal.json records the final reproducible formal configuration. The formal subset is the first 20,000/2,000/2,000 examples of the fixed seed-42 split, selected only for compute budget and recorded in README.md.
